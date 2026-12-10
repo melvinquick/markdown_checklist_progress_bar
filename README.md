@@ -14,6 +14,8 @@
 
 <br>
 
+> **Disclaimer**: This is _almost_ fully written with AI. I have no javascript knowledge to speak of as I mostly work in Python and various Shell Languages. Please use at your own risk. I made this to solve a problem I personally was having and wanted a resolution to.
+
 ## About
 
 GitHub Flavored Markdown gives you a checkbox per line. What it doesn't give you is any idea how far through the list you are. I got tired of counting rows to work out that I was 29% through a 190-item queue, so I wrote the thing that tells me.
