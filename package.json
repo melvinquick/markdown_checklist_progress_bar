@@ -1,0 +1,101 @@
+{
+  "name": "markdown-checklist-progress-bar",
+  "displayName": "Markdown Checklist Progress Bar",
+  "description": "Checklist progress bar for Markdown files.",
+  "version": "0.1.0",
+  "publisher": "melvinquick",
+  "license": "MIT",
+  "icon": "images/markdown_checklist_progress_bar-128.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/melvinquick/markdown_checklist_progress_bar"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "markdown",
+    "checklist",
+    "todo",
+    "task",
+    "progress",
+    "checkbox"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:markdown"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "Checklist Progress",
+      "properties": {
+        "checklistProgress.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the progress bar."
+        },
+        "checklistProgress.anchorMode": {
+          "type": "string",
+          "enum": [
+            "heading",
+            "cursor",
+            "viewport"
+          ],
+          "default": "heading",
+          "description": "Where the bar attaches. 'heading' pins it to the section heading, 'cursor' to the line your cursor is on, 'viewport' to the top visible line of the section so it follows you as you scroll."
+        },
+        "checklistProgress.barLength": {
+          "type": "number",
+          "default": 20,
+          "minimum": 5,
+          "maximum": 60,
+          "description": "Number of cells in the bar."
+        },
+        "checklistProgress.countNested": {
+          "type": "boolean",
+          "default": true,
+          "description": "Count nested checklist items as well as top-level ones."
+        },
+        "checklistProgress.minItems": {
+          "type": "number",
+          "default": 2,
+          "description": "Hide the bar for sections with fewer checkboxes than this."
+        },
+        "checklistProgress.showStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Also show progress in the status bar, which stays visible when the heading scrolls away."
+        },
+        "checklistProgress.color": {
+          "type": "string",
+          "default": "",
+          "description": "CSS color for the bar text. Empty uses the theme's dimmed CodeLens color."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "checklistProgress.toggle",
+        "title": "Checklist Progress: Toggle"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.75.0",
+    "@vscode/vsce": "^2.22.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@vscode/vsce-sign",
+      "keytar"
+    ]
+  }
+}

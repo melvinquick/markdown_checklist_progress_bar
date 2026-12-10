@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "module": "node16",
+    "target": "ES2022",
+    "types": ["node", "vscode"]
+  },
+  "exclude": ["node_modules"]
+}

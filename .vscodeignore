@@ -1,0 +1,15 @@
+.vscode/**
+node_modules/**
+**/*.map
+.gitignore
+jsconfig.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+*.vsix
+
+# Ship only the packaged icon; drop the other render sizes
+images/markdown_checklist_progress_bar-16.png
+images/markdown_checklist_progress_bar-32.png
+images/markdown_checklist_progress_bar-64.png
+images/markdown_checklist_progress_bar-256.png
+images/markdown_checklist_progress_bar-512.png

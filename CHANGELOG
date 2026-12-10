@@ -1,0 +1,17 @@
+# Markdown Checklist Progress Bar Release Notes
+
+## 0.1.0 (10 Dec 2026)
+
+### New Features
+
+- Initial release
+- Added an inline progress bar showing how many checkboxes are complete in the markdown section your cursor is in
+- Sections are delimited by ATX headings (`#` through `######`), each with its own independent count
+- Added `anchorMode` to control where the bar attaches: `heading` pins it to the section heading, `cursor` follows the line your cursor is on, and `viewport` keeps it on screen while scrolling within the section
+- Added a status bar readout with a compact bar, completion percentage, and section title, which stays visible when the heading scrolls out of view
+- The bar is rendered as an editor decoration, so the markdown file is never modified
+- Added the `Checklist Progress: Toggle` command to enable or disable the decoration
+- Added settings for bar length, anchor mode, nested item counting, minimum item count, colour, and status bar visibility
+- Checklists inside fenced code blocks are ignored
+- Recognises `-`, `*`, `+`, and ordered list checkboxes, including nested items and blockquoted lists
+- Documents are re-parsed only when their text changes, and the bar re-renders only when the target section or its counts change
