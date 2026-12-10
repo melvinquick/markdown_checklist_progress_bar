@@ -85,7 +85,7 @@
     ]
   },
   "scripts": {
-    "package": "vsce package --no-dependencies"
+    "package": "vsce package --no-dependencies --out markdown-checklist-progress-bar.vsix"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
