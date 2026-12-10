@@ -47,7 +47,7 @@ pnpm run package
 `vsce` prints the packaged filename when it finishes. It's derived from the `name` and `version` fields in `package.json`, so it always reads `markdown-checklist-progress-bar-<version>.vsix`. Install the file that was just produced:
 
 ```bash
-code --install-extension markdown-checklist-progress-bar-*.vsix --force
+code --install-extension markdown-checklist-progress-bar.vsix --force
 ```
 
 `--force` is required when reinstalling over a copy of the same version — otherwise VS Code treats it as already installed and does nothing. Reload the window afterwards for the new build to load.
